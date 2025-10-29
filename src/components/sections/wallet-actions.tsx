@@ -9,10 +9,10 @@ import {
   useSignTypedData,
 } from "@privy-io/react-auth";
 import {
-  useSendTransaction as useSendTransactionSolana,
+  useSignAndSendTransaction as useSendTransactionSolana,
   useSignMessage as useSignMessageSolana,
   useSignTransaction as useSignTransactionSolana,
-  useConnectedStandardWallets,
+  useWallets as useSolanaWallets,
 } from "@privy-io/react-auth/solana";
 import bs58 from "bs58";
 import {

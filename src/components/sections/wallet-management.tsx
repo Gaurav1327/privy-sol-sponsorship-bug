@@ -3,9 +3,9 @@ import { useState, useMemo, useEffect } from "react";
 import {
   useImportWallet as useImportWalletEvm,
   usePrivy,
-  useSolanaWallets,
   useWallets,
 } from "@privy-io/react-auth";
+import { useWallets as useSolanaWallets } from "@privy-io/react-auth/solana";
 import {
   useImportWallet as useImportWalletSolana,
   useExportWallet as useExportWalletSolana,
@@ -40,7 +40,7 @@ const WalletManagement = () => {
       address: wallet.address,
       type: "solana" as const,
       name: wallet.address,
-      isPrivy: wallet.walletClientType === "privy",
+      isPrivy: true,
     }));
 
     return [...evmWallets, ...solanaWallets];

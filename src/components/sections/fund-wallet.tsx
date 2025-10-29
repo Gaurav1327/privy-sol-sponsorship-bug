@@ -3,9 +3,9 @@
 import { useState, useMemo, useEffect } from "react";
 import {
   useFundWallet as useFundWalletEvm,
-  useSolanaWallets as useWalletsSolana,
   useWallets as useWalletsEvm,
 } from "@privy-io/react-auth";
+import { useWallets as useWalletsSolana } from "@privy-io/react-auth/solana";
 import Section from "../reusables/section";
 
 import { useFundWallet as useFundWalletSolana } from "@privy-io/react-auth/solana";
@@ -63,10 +63,10 @@ const FundWallet = () => {
       return;
     }
     try {
-      fundWalletEvm(selectedWallet.address, {
-        amount: "1",
-        ...(asset && { asset }),
-      });
+      // fundWalletEvm(selectedWallet.address, {
+      //   amount: "1",
+      //   ...(asset && { asset }),
+      // });
     } catch (error) {
       console.log(error);
       showErrorToast("Failed to fund wallet. Please try again.");
@@ -78,10 +78,10 @@ const FundWallet = () => {
       return;
     }
     try {
-      fundWalletSolana(selectedWallet.address, {
-        amount: "1",
-        ...(asset && { asset }),
-      });
+      // fundWalletSolana(selectedWallet.address, {
+      //   amount: "1",
+      //   ...(asset && { asset }),
+      // });
     } catch (error) {
       console.log(error);
       showErrorToast("Failed to fund wallet. Please try again.");

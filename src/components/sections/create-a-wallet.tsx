@@ -2,9 +2,9 @@
 
 import {
   useCreateWallet as useCreateEvmWallet,
-  useSolanaWallets,
 } from "@privy-io/react-auth";
 import { useCreateWallet as useCreateWalletExtendedChains } from "@privy-io/react-auth/extended-chains";
+import { useCreateWallet as useSolanaWallets } from "@privy-io/react-auth/solana";
 import Section from "../reusables/section";
 import { showSuccessToast, showErrorToast } from "../ui/custom-toast";
 
